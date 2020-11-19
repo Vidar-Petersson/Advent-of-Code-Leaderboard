@@ -65,6 +65,9 @@ function generateTable(table, data) {
     n = 0
     for (let element of data) {
         n ++;
+        if (n >= 21) {
+            break
+        }
         let row = table.insertRow();
         let cell = row.insertCell();
 
@@ -85,8 +88,5 @@ function generateTable(table, data) {
     }
 }
 
-/* getData().then(members => {
-
-}); */
 getData()
 setInterval(getData, 900000) 

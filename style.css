@@ -58,16 +58,24 @@ html {
     display: flex;
     justify-content: center;
     /* align-items: center; */
+    border-bottom: 1px solid var(--secondary-color);
+    
 }
 table, th, td {
     
 }
 tbody>tr>:nth-child(3){ 
     color: #ffff66;
+    text-align: center;
     }
+tbody>tr>:nth-child(4), thead>tr>:nth-child(4), thead>tr>:nth-child(3){ 
+    text-align: center;
+    }
+
 table {
     width: 85%;
     font-size: 2em;
+    
 }
 th {
     border-bottom: 1px solid var(--secondary-color);
@@ -75,6 +83,20 @@ th {
 th, td {
     text-align: left;
     padding: 0.3em 0em;
+}
+
+footer {
+    grid-area: fo;
+    display: flex;
+    /* justify-content: center; */
+    /* align-items: center; */
+    align-items: center;
+    /* justify-content: center; */
+    /* width: 85%; */
+    padding: 0 7vw 2vw 7vw;
+    text-align: center;
+    font-size: 1.5em;
+    
 }
 
 .snowflake {
