@@ -29,7 +29,7 @@ html {
     "ta"
     "fo";
     height: 100vh;
-    grid-template-rows: 20vh auto 10vh;
+    grid-template-rows: 17vh auto 10vh;
 
 /*     display: flex;
     justify-content: center;
@@ -44,13 +44,14 @@ html {
     justify-content: center;
 }
 .header .logo {
-    width: 50%;
+    width: 45%;
     display: flex;
     align-self: center;
 }
 .header h1 {
     color: var(--secondary-color);
-    font-size: 4em;
+    font-size: 5em;
+    margin-top: 0.5em;
     text-shadow: 0 0 6px #009900, 0 0 15px #009900;
 }
 .main {
