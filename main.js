@@ -6,8 +6,7 @@
 //Visa i HTML-table (position, namn, poäng/stars)
 //Göra det generellt så att desto fler som joinar desto längre blir listan, till en gräns
 
-const aocApiUrl = "sampleData.json" //"https://adventofcode.com/2019/leaderboard/private/view/717020.json"
-document.cookie = "session=53616c7465645f5f2c42c0b4fbc888e7484507bf47c955908b4b124c7a9603465fcd1a5231abd63e81657c0c6eb6be52"
+const aocApiUrl = "response.json" //"https://adventofcode.com/2020/leaderboard/private/view/947889.json" //
 
 async function getData() {
     //No 'Access-Control-Allow-Origin' header is present on the requested resource.
@@ -89,4 +88,4 @@ function generateTable(table, data) {
 }
 
 getData()
-setInterval(getData, 900000) 
+setInterval(getData, 1800000) 
