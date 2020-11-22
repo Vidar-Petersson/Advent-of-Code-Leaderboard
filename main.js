@@ -11,8 +11,7 @@ const aocApiUrl = "response.json" //"https://adventofcode.com/2020/leaderboard/p
 async function getData() {
     //No 'Access-Control-Allow-Origin' header is present on the requested resource.
     const response = await fetch(aocApiUrl, {
-        method: "GET",
-        credentials: "same-origin"
+        method: "GET"
     });
     const data = await response.json();
     console.log("Fetching Data")
@@ -45,7 +44,7 @@ function sortByScore(members) {
             var highestScoreId = ""
             
             for (var ids in mostStarsId) {
-                if (members[mostStarsId[ids]].local_score > highestScore) {
+                if (members[mostStarsId[ids]].local_score >= highestScore) {
                     highestScore = members[mostStarsId[ids]].local_score
                     highestScoreId = mostStarsId[ids]
                 }
