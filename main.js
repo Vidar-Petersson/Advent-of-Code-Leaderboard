@@ -59,11 +59,37 @@ function sortByScore(members) {
 }
 
 function generateTable(table, data) {
+    console.log(data)
+
     table.innerHTML = ""
     n = 0
     for (let element of data) {
         n ++;
-        if (n >= 21) {
+        if (n >= 19) {
+            let row = table.insertRow();
+            let cell = row.insertCell();
+    
+            let text = document.createTextNode("...");
+            cell.appendChild(text);
+
+            row = table.insertRow();
+            cell = row.insertCell();
+    
+            text = document.createTextNode(data.length);
+            cell.appendChild(text);
+    
+            cell = row.insertCell();
+            text = document.createTextNode(data[(data.length) - 1].name);
+            cell.appendChild(text);
+    
+            cell = row.insertCell();
+            text = document.createTextNode(data[(data.length) - 1].stars + "★");
+            cell.appendChild(text);
+            
+            cell = row.insertCell();
+            text = document.createTextNode("(" + data[(data.length) - 1].local_score + ")");
+            cell.appendChild(text);
+            
             break
         }
         let row = table.insertRow();
