@@ -92,11 +92,12 @@ footer {
     /* justify-content: center; */
     /* align-items: center; */
     align-items: center;
-    /* justify-content: center; */
+    justify-content: center;
     /* width: 85%; */
-    padding: 0 7vw 2vw 7vw;
+    padding: 0 7vw 1vw 7vw;
     text-align: center;
     font-size: 1.5em;
+    flex-direction: column;
     
 }
 
