@@ -14,6 +14,7 @@
     padding: 0;
     list-style: none;
     text-decoration: none;
+
 }
 
 html {
@@ -29,7 +30,8 @@ html {
     "ta"
     "fo";
     height: 100vh;
-    grid-template-rows: 17vh auto 10vh;
+    grid-template-rows: 23vh auto 10vh;
+    /* grid-template-rows: 17vh auto 10vh; */
 
 /*     display: flex;
     justify-content: center;
@@ -42,7 +44,17 @@ html {
     flex-direction: column;
     align-items: center;
     justify-content: center;
+    text-align: center;
+    
 }
+.main p {
+    width: 85%;
+    font-size: 2rem;
+    line-height: 1.6;
+    text-align: left;
+    margin-top: 5rem;
+}
+
 .header .logo {
     width: 45%;
     display: flex;
@@ -50,15 +62,22 @@ html {
 }
 .header h1 {
     color: var(--secondary-color);
-    font-size: 5em;
-    margin-top: 0.5em;
+    font-size: 5rem;
+    margin-top: 0.5rem;
+    text-shadow: 0 0 6px #009900, 0 0 15px #009900;
+}
+.header h2 {
+    color: var(--secondary-color);
+    font-size: 3rem;
+    margin-top: 0.5rem;
     text-shadow: 0 0 6px #009900, 0 0 15px #009900;
 }
 .main {
     grid-area: ta;
     display: flex;
-    justify-content: center;
-    /* align-items: center; */
+    /* justify-content: center; */
+    flex-direction: column;
+    align-items: center;
     border-bottom: 1px solid var(--secondary-color);
     
 }
@@ -75,7 +94,7 @@ tbody>tr>:nth-child(4), thead>tr>:nth-child(4), thead>tr>:nth-child(3){
 
 table {
     width: 85%;
-    font-size: 2em;
+    font-size: 2rem;
     
 }
 th {
@@ -83,7 +102,7 @@ th {
 }
 th, td {
     text-align: left;
-    padding: 0.3em 0em;
+    padding: 0.3rem 0rem;
 }
 
 footer {
@@ -96,14 +115,13 @@ footer {
     /* width: 85%; */
     padding: 0 7vw 1vw 7vw;
     text-align: center;
-    font-size: 1.5em;
+    font-size: 1.5rem;
     flex-direction: column;
-    
 }
 
 .snowflake {
     color: #fff;
-    font-size: 1em;
+    font-size: 1rem;
     font-family: Arial;
     text-shadow: 0 0 1px #000;
   }
