@@ -60,6 +60,7 @@ function sortByScore(members) {
 
 function generateTable(table, data) {
     console.log(data)
+    //console.log(data)
     table.innerHTML = ""
     n = 0
     for (let element of data) {
