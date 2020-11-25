@@ -116,6 +116,7 @@ footer {
     padding: 0 7vw 1vw 7vw;
     text-align: center;
     font-size: 1.8rem;
+    /* font-size: 1.8rem; */
     flex-direction: column;
 }
 
