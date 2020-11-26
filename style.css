@@ -75,7 +75,7 @@ html {
     flex-direction: column;
     align-items: center;
     border-bottom: 1px solid #00cc00;
-    height: 64vh;
+    height: 62vh;
 }
 table, th, td {
     
@@ -114,7 +114,7 @@ footer {
     font-size: 1.8rem;
     /* font-size: 1.8rem; */
     flex-direction: column;
-    height: 10vh;
+    height: 9vh;
 }
 
 .snowflake {
