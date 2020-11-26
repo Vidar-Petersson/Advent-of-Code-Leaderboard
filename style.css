@@ -25,7 +25,7 @@ html {
     "ta"
     "fo";
     height: 100vh;
-    padding-top: 5vh;
+    padding-top: 3vh;
     grid-template-rows: 23vh auto 10vh;
     /* grid-template-rows: 17vh auto 10vh; */
 
@@ -75,6 +75,7 @@ html {
     flex-direction: column;
     align-items: center;
     border-bottom: 1px solid #00cc00;
+    height: 100%;
     
 }
 table, th, td {
