@@ -18,7 +18,7 @@
 }
 
 html {
-    background-color: var(--background-color);
+    background-color:  #0F0F23;
     font-family: 'Source Code Pro', monospace;
     /* line-height: 1.4; */
 }
@@ -61,13 +61,13 @@ html {
     align-self: center;
 }
 .header h1 {
-    color: var(--secondary-color);
+    color: #00cc00;
     font-size: 5rem;
     margin-top: 0.5rem;
     text-shadow: 0 0 6px #009900, 0 0 15px #009900;
 }
 .header h2 {
-    color: var(--secondary-color);
+    color: #00cc00;
     font-size: 3rem;
     margin-top: 0.5rem;
     text-shadow: 0 0 6px #009900, 0 0 15px #009900;
@@ -78,7 +78,7 @@ html {
     /* justify-content: center; */
     flex-direction: column;
     align-items: center;
-    border-bottom: 1px solid var(--secondary-color);
+    border-bottom: 1px solid #00cc00;
     
 }
 table, th, td {
@@ -98,7 +98,7 @@ table {
     
 }
 th {
-    border-bottom: 1px solid var(--secondary-color);
+    border-bottom: 1px solid #00cc00;
 }
 th, td {
     text-align: left;
