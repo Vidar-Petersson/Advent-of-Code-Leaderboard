@@ -1,11 +1,6 @@
 
-:root {
-    --background-color: #0F0F23;
-    --primary-color: rgba(100, 100, 100, 0.5);
-    --secondary-color: #00cc00;
-}
-
-@import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro&display=swap');
+/* @import url('https://fonts.googleapis.com/css2?family=Source+Code+Pro&display=swap'); */
+@font-face { font-family: Source Code Pro; src: url('fonts/SourceCodePro-Regular.ttf'); }
 
 * {
     color: white;
@@ -30,6 +25,7 @@ html {
     "ta"
     "fo";
     height: 100vh;
+    padding-top: 5vh;
     grid-template-rows: 23vh auto 10vh;
     /* grid-template-rows: 17vh auto 10vh; */
 
@@ -39,13 +35,13 @@ html {
     margin: 20px; */
 }
 .header {
-    grid-area: he;
+    /* grid-area: he; */
     display: flex;
     flex-direction: column;
     align-items: center;
     justify-content: center;
     text-align: center;
-    
+    height: 23vh;
 }
 .main p {
     width: 85%;
@@ -73,7 +69,7 @@ html {
     text-shadow: 0 0 6px #009900, 0 0 15px #009900;
 }
 .main {
-    grid-area: ta;
+    /* grid-area: ta; */
     display: flex;
     /* justify-content: center; */
     flex-direction: column;
@@ -106,7 +102,7 @@ th, td {
 }
 
 footer {
-    grid-area: fo;
+    /* grid-area: fo; */
     display: flex;
     /* justify-content: center; */
     /* align-items: center; */
@@ -118,6 +114,7 @@ footer {
     font-size: 1.8rem;
     /* font-size: 1.8rem; */
     flex-direction: column;
+    height: 10vh;
 }
 
 .snowflake {
