@@ -6,7 +6,7 @@
 //Visa i HTML-table (position, namn, poäng/stars)
 //Göra det generellt så att desto fler som joinar desto längre blir listan, till en gräns
 
-const aocApiUrl = "response.json" //"https://adventofcode.com/2020/leaderboard/private/view/947889.json" //
+const aocApiUrl = "sampleData.json" //"response.json" //
 
 async function getData() {
     //No 'Access-Control-Allow-Origin' header is present on the requested resource.
@@ -14,12 +14,20 @@ async function getData() {
         method: "GET"
     });
     const data = await response.json();
-    console.log("Fetching Data")
 
     var members = data.members
     memberArray = sortByScore(members)
-    generateTable(document.querySelector("tbody"), memberArray);
+    generateTable(document.getElementById("tablet"), memberArray);
 }
+
+//Debugging code
+//document.getElementById("test").innerHTML = "Test"
+/* fetch("response.json")
+  .then(response => response.json())
+  .then(data => sortByScore(data.members))
+  .then(memberArray => (generateTable(document.getElementById("tablet"), memberArray))) */
+
+
 
 //Badly written function, does its job but not efficient
 function sortByScore(members) {
@@ -60,15 +68,10 @@ function sortByScore(members) {
 
 function generateTable(table, data) {
     console.log(data)
-    //console.log(data)
+
     table.innerHTML = ""
     n = 0
-    let row = table.insertRow();
-    let cell = row.insertCell();
-
-    let text = document.createTextNode("Halloj");
-    cell.appendChild(text);
-/*     for (let element of data) {
+    for (let element of data) {
         n ++;
         if (n >= 19) {
             let row = table.insertRow();
@@ -114,9 +117,7 @@ function generateTable(table, data) {
         cell = row.insertCell();
         text = document.createTextNode("(" + element.local_score + ")");
         cell.appendChild(text);
-    } */
+    }
 }
 
 getData()
-//setInterval(getData, 5000) 
-//setInterval(getData, 1800000) 

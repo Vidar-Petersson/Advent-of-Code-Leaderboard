@@ -1,0 +1,96 @@
+{
+    "members": {
+        "372049": {
+            "stars": 0,
+            "completion_day_level": {},
+            "local_score": 0,
+            "last_star_ts": 0,
+            "global_score": 0,
+            "name": "Alve Svarén",
+            "id": "372049"
+        },
+        "947889": {
+            "local_score": 0,
+            "completion_day_level": {},
+            "stars": 0,
+            "last_star_ts": 0,
+            "global_score": 0,
+            "id": "947889",
+            "name": "Vidar Petersson"
+        },
+        "962454": {
+            "global_score": 0,
+            "id": "962454",
+            "name": "Peter Alnås",
+            "local_score": 0,
+            "stars": 0,
+            "completion_day_level": {},
+            "last_star_ts": 0
+        },
+        "963461": {
+            "last_star_ts": 0,
+            "completion_day_level": {},
+            "stars": 0,
+            "local_score": 0,
+            "name": "My Eklund Lovell",
+            "id": "963461",
+            "global_score": 0
+        },
+        "964060": {
+            "last_star_ts": 0,
+            "local_score": 0,
+            "stars": 0,
+            "completion_day_level": {},
+            "id": "964060",
+            "name": "Anton Hagser",
+            "global_score": 0
+        },
+        "966322": {
+            "id": "966322",
+            "name": "Folke Ishii",
+            "global_score": 0,
+            "last_star_ts": 0,
+            "local_score": 0,
+            "stars": 0,
+            "completion_day_level": {}
+        },
+        "966323": {
+            "id": "966323",
+            "name": "Axel Holgersson",
+            "global_score": 0,
+            "last_star_ts": 0,
+            "local_score": 5,
+            "completion_day_level": {},
+            "stars": 3
+        },
+        "966327": {
+            "name": "Ludwig Granstedt",
+            "id": "966327",
+            "global_score": 0,
+            "last_star_ts": 0,
+            "completion_day_level": {},
+            "stars": 0,
+            "local_score": 0
+        },
+        "966334": {
+            "global_score": 0,
+            "id": "966334",
+            "name": "Sixten Klementsson",
+            "local_score": 0,
+            "completion_day_level": {},
+            "stars": 0,
+            "last_star_ts": 0
+        },
+        "966335": {
+            "last_star_ts": 0,
+            "stars": 0,
+            "completion_day_level": {},
+            "local_score": 0,
+            "name": "Elias Almqvist",
+            "id": "966335",
+            "global_score": 0
+        }
+    },
+    "owner_id": "947889",
+    "event": "2020"
+}
