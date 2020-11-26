@@ -63,7 +63,12 @@ function generateTable(table, data) {
     //console.log(data)
     table.innerHTML = ""
     n = 0
-    for (let element of data) {
+    let row = table.insertRow();
+    let cell = row.insertCell();
+
+    let text = document.createTextNode("Halloj");
+    cell.appendChild(text);
+/*     for (let element of data) {
         n ++;
         if (n >= 19) {
             let row = table.insertRow();
@@ -109,7 +114,7 @@ function generateTable(table, data) {
         cell = row.insertCell();
         text = document.createTextNode("(" + element.local_score + ")");
         cell.appendChild(text);
-    }
+    } */
 }
 
 getData()
