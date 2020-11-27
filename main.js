@@ -1,15 +1,8 @@
 //Att Göra Lista:
-//Hämta JSON-data från AoC
-    //Verifikation med Session-cookies
-    //Uppdateringsintervall
-//Sortera JSON efter högst local_score -Done
-//Visa i HTML-table (position, namn, poäng/stars)
-//Göra det generellt så att desto fler som joinar desto längre blir listan, till en gräns
 
-const aocApiUrl = "sampleData.json" //"response.json" //
+const aocApiUrl = "sampleData.json" //"response.json" på severn//
 
 async function getData() {
-    //No 'Access-Control-Allow-Origin' header is present on the requested resource.
     const response = await fetch(aocApiUrl, {
         method: "GET"
     });
@@ -26,7 +19,6 @@ async function getData() {
   .then(response => response.json())
   .then(data => sortByScore(data.members))
   .then(memberArray => (generateTable(document.getElementById("tablet"), memberArray))) */
-
 
 
 //Badly written function, does its job but not efficient
