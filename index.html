@@ -1,29 +1,22 @@
+<!-- html document for Advent of Code event -->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta http-equiv="refresh" content="20" />
-    <!-- <meta http-equiv="refresh" content="1800" /> -->
-    <link rel="stylesheet" href="style.css?v=1">
+    <link rel="stylesheet" href="css/style.css?v=1">
     <title>NTI - Advent of Code</title>
 </head>
 <body>
-
-    <div id="main-wrapper">
-        <div class="header">
-            <img src="img/NTI_Johannebergs_Programmeringsklubb_vit.png" class="logo">
-            <h2>presenterar</h2>
-            <h1>Advent of Code 2020</h1>
-            <h2 id="demo"></h2>
-            
-        </div>
-
+    <main id="main-wrapper">
         <div class="main">
-            <!-- <p>Nu är det dags igen! Även om denna jul blir annorlunda så kan man iallafall lita på programmerarnas egna adventskalender, <span style="color:#00cc00">Advent of Code</span>. I år som tävling för hela skolan!</p>
-            <p><span style="color:#00cc00">Advent of Code</span> är en adventskalender med programmeringsproblem som släpps varje dag med olika svårighetsgrad. Där alla med grundläggande programmerings- och problemlösningskunskaper har en chans. <span style="color:#00cc00">Programmeringsklubben</span> kommer köra en tävling för alla er elever på skolan, ställningen kommer visas här i realtid. Du vinner genom att samla flest <span style="color:#ffff66">stjärnor</span> snabbast under december. Fina <span style="color:#ffff66">priser</span> utlovas. Mer info och gött häng hittas i vår Discord.</p>
-            <p>Bara testa dina kunskaper eller slåss mot <span style="color:#ffff66">skoleliten?</span> Anmäl dig nedan, det blir kul!</p> -->
-            <p id="test"></p>
+            <header class="header">
+                <img src="img/NTI_Johannebergs_Programmeringsklubb_vit.png" class="logo">
+                <h2>presenterar</h2>
+                <h1>Advent of Code 2020</h1>
+                <h2 id="demo"></h2>
+            </header>
             <table>
                 <thead>
                     <th>Plats</th>
@@ -38,8 +31,8 @@
         </div>
 
         <footer>
-            <p>För att vara med i tävling: Gå till <span style="color:#ffff66; text-decoration: underline">adventofcode.com</span>, logga in, ange ditt riktiga namn och joina private leaderboard <span style="color:#ffff66">"947889-bce02c15"</span>!</p>
-            <!-- <p>Vinnaren kommer utses den 25:e december!</p> -->
+            <p>För att vara med i tävling: Gå till <span class="link">adventofcode.com</span>, logga in, ange ditt riktiga namn och joina private leaderboard <span class="link">"947889-bce02c15"</span>!</p>
+            <h2>Vinnarna kommer utses den 25:e december!</h3>
         </footer>
     </div>
 
@@ -74,9 +67,9 @@
         <div class="snowflake">
         ❄
         </div>
-    </div>
-    <!-- <script>document.getElementById("demo").innerHTML = "My First JavaScript";</script> -->
+    </main>
+
     <script src="main.js?v=1"></script>
-    <script src="count.js?=1"></script>
+    <script src="count.js?u=1"></script>
 </body>
 </html>
